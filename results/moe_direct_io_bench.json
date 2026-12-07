@@ -1,0 +1,47 @@
+{
+  "num_layers": 48,
+  "num_experts": 128,
+  "expert_slab_bytes": 2437120,
+  "rows": [
+    {
+      "k_uniq": 8,
+      "total_experts_read": 384,
+      "total_mib_read": 892.5,
+      "wall_ms": 396.68770000207587,
+      "effective_bw_mib_s": 2249.880699591466,
+      "rss_before_mib": 839.64453125,
+      "rss_after_mib": 839.64453125,
+      "rss_delta_mib": 0.0
+    },
+    {
+      "k_uniq": 24,
+      "total_experts_read": 1152,
+      "total_mib_read": 2677.5,
+      "wall_ms": 1170.5507000006037,
+      "effective_bw_mib_s": 2287.3849035318326,
+      "rss_before_mib": 839.66015625,
+      "rss_after_mib": 839.66015625,
+      "rss_delta_mib": 0.0
+    },
+    {
+      "k_uniq": 48,
+      "total_experts_read": 2304,
+      "total_mib_read": 5355.0,
+      "wall_ms": 2386.6290999976627,
+      "effective_bw_mib_s": 2243.7504009337877,
+      "rss_before_mib": 839.6796875,
+      "rss_after_mib": 839.6796875,
+      "rss_delta_mib": 0.0
+    },
+    {
+      "k_uniq": 96,
+      "total_experts_read": 4608,
+      "total_mib_read": 10710.0,
+      "wall_ms": 4713.586099998793,
+      "effective_bw_mib_s": 2272.1553765619647,
+      "rss_before_mib": 839.7265625,
+      "rss_after_mib": 839.7265625,
+      "rss_delta_mib": 0.0
+    }
+  ]
+}

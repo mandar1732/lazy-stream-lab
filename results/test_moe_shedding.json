@@ -1,0 +1,31 @@
+{
+  "orig_nodes": 32,
+  "surviving_ids": [
+    0,
+    1,
+    5
+  ],
+  "surviving_count": 3,
+  "surviving_by_layer": [
+    4,
+    3,
+    3,
+    3
+  ],
+  "free_riders_kept": 4,
+  "subtree_argmax_match": 3,
+  "subtree_argmax_total": 3,
+  "greedy_accepted_orig": [
+    0,
+    1,
+    5
+  ],
+  "tested_compaction_path": [
+    0,
+    1,
+    5
+  ],
+  "compact_next_token": 323,
+  "seq_next_token": 323,
+  "kv_compaction_match": true
+}

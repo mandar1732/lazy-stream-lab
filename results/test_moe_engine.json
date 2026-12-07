@@ -1,0 +1,12 @@
+{
+  "layer0_experts_count": 55,
+  "layer0_experts_match": true,
+  "layer0_max_abs_diff": 0.0,
+  "layer0_mean_abs_diff": 0.0,
+  "lru_16tok_match": 16,
+  "tree_7node_argmax_match": 7,
+  "tree_branch_compact_match": true,
+  "tree_max_logit_diff": 1.5625,
+  "tree_mean_logit_diff": 0.25390625,
+  "decoded_16_sample": "Multi-level page tables and Translation Lookaside Buffers (TLBs) are key"
+}

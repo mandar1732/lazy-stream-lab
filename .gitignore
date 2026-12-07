@@ -1,0 +1,44 @@
+# Local model checkpoints, packed NVMe slabs, external binaries, and environments
+models/
+slabs/
+sliced/
+tools/
+v1/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Large binaries, model weights, archives, and media captures
+*.slab
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.log
+output.txt
+.DS_Store
+Thumbs.db
+
+# Ignore raw logs/media under results/ while keeping verified JSON telemetry
+results/*
+!results/*.json
+
+# Explicitly allow documentation charts and screenshots
+!docs/
+!docs/charts/
+!docs/charts/*.png
+!docs/media/
+!docs/media/*.png
+!docs/media/*.jpg
+!docs/media/*.jpeg

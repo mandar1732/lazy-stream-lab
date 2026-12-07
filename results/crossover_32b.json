@@ -1,0 +1,59 @@
+{
+  "engine_init_s": 5.711668800000552,
+  "past_len": 64,
+  "lm_head_chunks": 10,
+  "rows": [
+    {
+      "q_len": 64,
+      "status": "OK",
+      "total_sweep_ms": 6005.792699999802,
+      "lm_head_ms": 188.68949999887263,
+      "peak_alloc_mib": 673.16064453125,
+      "peak_reserved_mib": 696.0,
+      "smi_vram_peak_mib": 1058.0,
+      "ram_rss_peak_mib": 6841.90234375
+    },
+    {
+      "q_len": 128,
+      "status": "OK",
+      "total_sweep_ms": 6032.684100000552,
+      "lm_head_ms": 196.3618999998289,
+      "peak_alloc_mib": 693.58056640625,
+      "peak_reserved_mib": 726.0,
+      "smi_vram_peak_mib": 1089.0,
+      "ram_rss_peak_mib": 6843.375
+    },
+    {
+      "q_len": 256,
+      "status": "OK",
+      "total_sweep_ms": 6083.5060000008525,
+      "lm_head_ms": 226.62700000000768,
+      "peak_alloc_mib": 866.78564453125,
+      "peak_reserved_mib": 942.0,
+      "smi_vram_peak_mib": 1305.0,
+      "ram_rss_peak_mib": 6847.82421875
+    },
+    {
+      "q_len": 384,
+      "status": "OK",
+      "total_sweep_ms": 6126.964700000826,
+      "lm_head_ms": 255.967299999611,
+      "peak_alloc_mib": 916.52197265625,
+      "peak_reserved_mib": 988.0,
+      "smi_vram_peak_mib": 1351.0,
+      "ram_rss_peak_mib": 6849.59375
+    },
+    {
+      "q_len": 512,
+      "status": "OK",
+      "total_sweep_ms": 6235.676399999647,
+      "lm_head_ms": 283.0274999996618,
+      "peak_alloc_mib": 980.69580078125,
+      "peak_reserved_mib": 1204.0,
+      "smi_vram_peak_mib": 1567.0,
+      "ram_rss_peak_mib": 6850.46875
+    }
+  ],
+  "selected_k_star": 256,
+  "selection_rule": "max q_len (capped at 256 for Step 4 draft latency balance) with smi_vram_peak_mib + 650 < 2048 and total_sweep_ms < 6800"
+}

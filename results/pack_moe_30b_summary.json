@@ -1,0 +1,15 @@
+{
+  "elapsed_s": 58.927831299999525,
+  "keys_accounted": 112227,
+  "keys_total": 112227,
+  "embed_and_norm_mib": 1187.0041885375977,
+  "attn_and_routers_mib": 452.76845359802246,
+  "expert_template_mib": 2.327082633972168,
+  "expert_slab_bytes": 2437120,
+  "expert_slab_mib": 2.32421875,
+  "total_experts_slab_gib": 13.9453125,
+  "total_experts_slab_mib": 14280.0,
+  "peak_rss_mib": 1700.84375,
+  "free_after_gib": 85.4669075012207,
+  "manifest_bytes": 402016
+}

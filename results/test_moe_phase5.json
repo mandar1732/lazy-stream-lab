@@ -1,0 +1,27 @@
+{
+  "l1_8_lfu_vram_peak_mib": 1911.0,
+  "l1_8_lfu_vram_peak_pct": 46.6552734375,
+  "l1_8_lfu_avail_ram_floor_mib": 5750.94140625,
+  "lfu8_vs_lru3_16tok_match": 16,
+  "subtree_ev_orig_nodes": 32,
+  "subtree_ev_surviving_ids": [
+    0,
+    1
+  ],
+  "subtree_ev_surviving_by_layer": [
+    10,
+    2,
+    2,
+    2
+  ],
+  "subtree_ev_free_riders_kept": 9,
+  "subtree_argmax_match": 2,
+  "subtree_argmax_total": 2,
+  "tested_compaction_path": [
+    0,
+    1
+  ],
+  "compact_next_token": 12632,
+  "seq_next_token": 12632,
+  "kv_compaction_match": true
+}

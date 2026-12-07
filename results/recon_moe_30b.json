@@ -1,0 +1,206 @@
+{
+  "free_disk_gib": 118.42679595947266,
+  "redundant_path_a_gib": {
+    "gguf_32b": 18.404936462640762,
+    "bnb_32b_shards": 17.892509293742478
+  },
+  "chosen_repo": "unsloth/Qwen3-30B-A3B-bnb-4bit",
+  "total_repo_gib": 15.59022550471127,
+  "repo_files": [
+    {
+      "rfilename": ".gitattributes",
+      "size_bytes": 1635
+    },
+    {
+      "rfilename": "README.md",
+      "size_bytes": 16209
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "size_bytes": 707
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "size_bytes": 4673
+    },
+    {
+      "rfilename": "config.json",
+      "size_bytes": 1565
+    },
+    {
+      "rfilename": "generation_config.json",
+      "size_bytes": 237
+    },
+    {
+      "rfilename": "merges.txt",
+      "size_bytes": 1671853
+    },
+    {
+      "rfilename": "model-00001-of-00004.safetensors",
+      "size_bytes": 5003583957
+    },
+    {
+      "rfilename": "model-00002-of-00004.safetensors",
+      "size_bytes": 5004623123
+    },
+    {
+      "rfilename": "model-00003-of-00004.safetensors",
+      "size_bytes": 5004491710
+    },
+    {
+      "rfilename": "model-00004-of-00004.safetensors",
+      "size_bytes": 1699698382
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "size_bytes": 11572484
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "size_bytes": 614
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "size_bytes": 11422654
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "size_bytes": 10534
+    },
+    {
+      "rfilename": "vocab.json",
+      "size_bytes": 2776833
+    }
+  ],
+  "arch_fields": {
+    "architectures": [
+      "Qwen3MoeForCausalLM"
+    ],
+    "model_type": "qwen3_moe",
+    "num_hidden_layers": 48,
+    "hidden_size": 2048,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 4,
+    "head_dim": 128,
+    "num_experts": 128,
+    "num_experts_per_tok": 8,
+    "moe_intermediate_size": 768,
+    "intermediate_size": 6144,
+    "tie_word_embeddings": false,
+    "norm_topk_prob": true,
+    "quantization_config": {
+      "_load_in_4bit": true,
+      "_load_in_8bit": false,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_quant_storage": "uint8",
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "llm_int8_skip_modules": [
+        "lm_head",
+        "multi_modal_projector",
+        "merger",
+        "modality_projection"
+      ],
+      "llm_int8_threshold": 6.0,
+      "load_in_4bit": true,
+      "load_in_8bit": false,
+      "quant_method": "bitsandbytes"
+    }
+  },
+  "weight_map_count": 112227,
+  "top_non_layer_keys": [
+    "lm_head.weight",
+    "model.embed_tokens.weight",
+    "model.norm.weight"
+  ],
+  "l0_norm_keys": [
+    "model.layers.0.input_layernorm.weight",
+    "model.layers.0.post_attention_layernorm.weight"
+  ],
+  "l0_attn_keys": [
+    "model.layers.0.self_attn.k_norm.weight",
+    "model.layers.0.self_attn.k_proj.weight",
+    "model.layers.0.self_attn.k_proj.weight.absmax",
+    "model.layers.0.self_attn.k_proj.weight.nested_absmax",
+    "model.layers.0.self_attn.k_proj.weight.nested_quant_map",
+    "model.layers.0.self_attn.k_proj.weight.quant_map",
+    "model.layers.0.self_attn.k_proj.weight.quant_state.bitsandbytes__nf4",
+    "model.layers.0.self_attn.o_proj.weight",
+    "model.layers.0.self_attn.o_proj.weight.absmax",
+    "model.layers.0.self_attn.o_proj.weight.nested_absmax",
+    "model.layers.0.self_attn.o_proj.weight.nested_quant_map",
+    "model.layers.0.self_attn.o_proj.weight.quant_map",
+    "model.layers.0.self_attn.o_proj.weight.quant_state.bitsandbytes__nf4",
+    "model.layers.0.self_attn.q_norm.weight",
+    "model.layers.0.self_attn.q_proj.weight",
+    "model.layers.0.self_attn.q_proj.weight.absmax",
+    "model.layers.0.self_attn.q_proj.weight.nested_absmax",
+    "model.layers.0.self_attn.q_proj.weight.nested_quant_map",
+    "model.layers.0.self_attn.q_proj.weight.quant_map",
+    "model.layers.0.self_attn.q_proj.weight.quant_state.bitsandbytes__nf4",
+    "model.layers.0.self_attn.v_proj.weight",
+    "model.layers.0.self_attn.v_proj.weight.absmax",
+    "model.layers.0.self_attn.v_proj.weight.nested_absmax",
+    "model.layers.0.self_attn.v_proj.weight.nested_quant_map",
+    "model.layers.0.self_attn.v_proj.weight.quant_map",
+    "model.layers.0.self_attn.v_proj.weight.quant_state.bitsandbytes__nf4"
+  ],
+  "l0_router_keys": [
+    "model.layers.0.mlp.gate.weight",
+    "model.layers.0.mlp.gate.weight.absmax",
+    "model.layers.0.mlp.gate.weight.nested_absmax",
+    "model.layers.0.mlp.gate.weight.nested_quant_map",
+    "model.layers.0.mlp.gate.weight.quant_map",
+    "model.layers.0.mlp.gate.weight.quant_state.bitsandbytes__nf4"
+  ],
+  "l0_e0_keys": [
+    "model.layers.0.mlp.experts.0.down_proj.weight",
+    "model.layers.0.mlp.experts.0.down_proj.weight.absmax",
+    "model.layers.0.mlp.experts.0.down_proj.weight.nested_absmax",
+    "model.layers.0.mlp.experts.0.down_proj.weight.nested_quant_map",
+    "model.layers.0.mlp.experts.0.down_proj.weight.quant_map",
+    "model.layers.0.mlp.experts.0.down_proj.weight.quant_state.bitsandbytes__nf4",
+    "model.layers.0.mlp.experts.0.gate_proj.weight",
+    "model.layers.0.mlp.experts.0.gate_proj.weight.absmax",
+    "model.layers.0.mlp.experts.0.gate_proj.weight.nested_absmax",
+    "model.layers.0.mlp.experts.0.gate_proj.weight.nested_quant_map",
+    "model.layers.0.mlp.experts.0.gate_proj.weight.quant_map",
+    "model.layers.0.mlp.experts.0.gate_proj.weight.quant_state.bitsandbytes__nf4",
+    "model.layers.0.mlp.experts.0.up_proj.weight",
+    "model.layers.0.mlp.experts.0.up_proj.weight.absmax",
+    "model.layers.0.mlp.experts.0.up_proj.weight.nested_absmax",
+    "model.layers.0.mlp.experts.0.up_proj.weight.nested_quant_map",
+    "model.layers.0.mlp.experts.0.up_proj.weight.quant_map",
+    "model.layers.0.mlp.experts.0.up_proj.weight.quant_state.bitsandbytes__nf4"
+  ],
+  "l0_fused_expert_sample": [
+    "model.layers.0.mlp.experts.1.down_proj.weight",
+    "model.layers.0.mlp.experts.1.down_proj.weight.absmax",
+    "model.layers.0.mlp.experts.1.down_proj.weight.nested_absmax",
+    "model.layers.0.mlp.experts.1.down_proj.weight.nested_quant_map",
+    "model.layers.0.mlp.experts.1.down_proj.weight.quant_map",
+    "model.layers.0.mlp.experts.1.down_proj.weight.quant_state.bitsandbytes__nf4",
+    "model.layers.0.mlp.experts.1.gate_proj.weight",
+    "model.layers.0.mlp.experts.1.gate_proj.weight.absmax",
+    "model.layers.0.mlp.experts.1.gate_proj.weight.nested_absmax",
+    "model.layers.0.mlp.experts.1.gate_proj.weight.nested_quant_map",
+    "model.layers.0.mlp.experts.1.gate_proj.weight.quant_map",
+    "model.layers.0.mlp.experts.1.gate_proj.weight.quant_state.bitsandbytes__nf4"
+  ],
+  "all_experts_uniform": true,
+  "mismatch_examples": [],
+  "gate": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "PASS": true
+  },
+  "v5_signatures": {
+    "Qwen3MoeDecoderLayer": "(self, hidden_states: torch.Tensor, attention_mask: torch.Tensor | None = None, position_ids: torch.LongTensor | None = None, past_key_values: transformers.cache_utils.Cache | None = None, use_cache: bool | None = False, position_embeddings: tuple[torch.Tensor, torch.Tensor] | None = None, **kwargs: typing_extensions.Unpack[transformers.utils.generic.TransformersKwargs]) -> torch.Tensor",
+    "Qwen3MoeSparseMoeBlock": "(self, hidden_states: torch.Tensor) -> torch.Tensor",
+    "Qwen3MoeAttention": "(self, hidden_states: torch.Tensor, position_embeddings: tuple[torch.Tensor, torch.Tensor], attention_mask: torch.Tensor | None, past_key_values: transformers.cache_utils.Cache | None = None, **kwargs: typing_extensions.Unpack[transformers.modeling_flash_attention_utils.FlashAttentionKwargs]) -> tuple[torch.Tensor, torch.Tensor | None]",
+    "Qwen3MoeExperts": "(self, hidden_states: torch.Tensor, top_k_index: torch.Tensor, top_k_weights: torch.Tensor) -> torch.Tensor"
+  }
+}
